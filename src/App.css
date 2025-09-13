@@ -1,0 +1,45 @@
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 200vh; /* full viewport height */
+}
+
+.main-content {
+  flex: 1; /* grow to push footer down */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Optional: footer styling */
+.site-footer {
+  background-color: #222;
+  color: #fff;
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.site-footer .footer-links {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.site-footer .footer-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-footer .footer-links a:hover {
+  text-decoration: underline;
+}

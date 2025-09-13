@@ -1,0 +1,18 @@
+/* Reset margin/padding and fix overflow */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+/* Ensure all main content is centered */
+#root {
+  width: 100%;
+  max-width: 1200px; /* optional, keeps content readable */
+  margin: auto;
+}

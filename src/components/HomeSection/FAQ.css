@@ -1,0 +1,40 @@
+.faq {
+  padding: 100px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.faq h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.faq-items {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.faq-item {
+  border-bottom: 1px solid #ccc;
+  padding: 15px 0;
+}
+
+.faq-question {
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+}
+
+.faq-answer {
+  margin-top: 10px;
+  color: #555;
+  padding-left: 15px;
+}
+
+.faq-toggle {
+  font-size: 1.5rem;
+}

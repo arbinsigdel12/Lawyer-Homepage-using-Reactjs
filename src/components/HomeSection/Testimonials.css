@@ -1,0 +1,46 @@
+.testimonials {
+  padding: 100px 20px;
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.testimonial-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.testimonial-card {
+  background-color: #fff;
+  padding: 20px;
+  max-width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.testimonial-card .review {
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.testimonial-card .name {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.testimonial-card .rating span {
+  color: #ccc;
+  font-size: 1.2rem;
+}
+
+.testimonial-card .rating span.filled {
+  color: #f5a623;
+}
